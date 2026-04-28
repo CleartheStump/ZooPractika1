@@ -1,0 +1,72 @@
+﻿@model ZooProject.Models.Animal
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="container">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/">Главная</a></li>
+            <li class="breadcrumb-item"><a href="/Animals">Животные</a></li>
+            <li class="breadcrumb-item active">@Model.Name</li>
+        </ol>
+    </nav>
+
+    <div class="animal-details">
+        <div class="row">
+            <div class="col-md-5">
+                <div class="animal-image">
+                    <img src="@Model.ImageUrl" alt="@Model.Name" class="img-fluid rounded" onerror="this.src='/images/placeholder.jpg'">
+                </div>
+            </div>
+            <div class="col-md-7">
+                <h1>@Model.Name</h1>
+                <p class="latin-name">@Model.LatinName</p>
+
+                <div class="animal-info">
+                    <div class="info-row">
+                        <span class="info-label">Вид:</span>
+                        <span class="info-value">@Model.Species</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Среда обитания:</span>
+                        <span class="info-value">@Model.Habitat</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Питание:</span>
+                        <span class="info-value">@Model.Diet</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Продолжительность жизни:</span>
+                        <span class="info-value">@Model.Lifespan лет</span>
+                    </div>
+                    @if (Model.IsEndangered)
+                    {
+                        <div class="info-row endangered">
+                            <span class="info-label">Статус:</span>
+                            <span class="info-value">🔴 Исчезающий вид</span>
+                        </div>
+                    }
+                </div>
+
+                <div class="description mt-3">
+                    <h3>Описание</h3>
+                    <p>@Model.Description</p>
+                </div>
+
+                <div class="fun-fact mt-3">
+                    <h3>Интересный факт</h3>
+                    <div class="fact-box">
+                        <span>@Model.FunFact</span>
+                    </div>
+                </div>
+
+                <div class="actions mt-4">
+                    <a href="/Animals" class="btn btn-secondary">← Назад к животным</a>
+                    <a href="/Tickets/Buy" class="btn btn-success">Купить билет на экскурсию</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

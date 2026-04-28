@@ -1,0 +1,54 @@
+﻿@model IEnumerable<ZooProject.Models.Animal>
+
+@{
+    ViewData["Title"] = "Наши животные";
+}
+
+<div class="container">
+    <h1 class="text-center mb-4">Наши животные</h1>
+
+    <div class="search-filter mb-4">
+        <input type="text" id="searchInput" class="form-control" placeholder="Поиск животных...">
+    </div>
+
+    <div class="row animals-grid" id="animalsGrid">
+        @foreach (var animal in Model)
+        {
+            <div class="col-md-3 col-sm-6 mb-4 animal-card" data-name="@animal.Name.ToLower()">
+                <div class="card h-100">
+                    <div class="card-img-wrapper">
+                        <img src="@animal.ImageUrl" class="card-img-top" alt="@animal.Name" onerror="this.src='/images/placeholder.jpg'">
+                        @if (animal.IsEndangered)
+                        {
+                            <span class="badge-endangered">Исчезающий вид</span>
+                        }
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">@animal.Name</h5>
+                        <p class="card-text text-muted">@animal.LatinName</p>
+                        <p class="card-text small">@animal.Species</p>
+                        <a href="/Animals/Details/@animal.Id" class="btn btn-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            var searchValue = this.value.toLowerCase();
+            var cards = document.querySelectorAll('.animal-card');
+
+            cards.forEach(function(card) {
+                var name = card.getAttribute('data-name');
+                if (name.includes(searchValue)) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
+}

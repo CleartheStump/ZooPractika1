@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Зоопарк</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- Подключение темы (по умолчанию светлая) -->
+    <link id="theme-style" rel="stylesheet" href="~/css/light-theme.css" asp-append-version="true" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                Зоопарк
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Animals">Животные</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Tickets/Buy">Купить билет</a>
+                    </li>
+                </ul>
+                <!-- Переключатель тем -->
+                <div class="theme-switcher">
+                    <button id="lightThemeBtn" class="btn btn-sm btn-outline-light me-2" title="Светлая тема">
+                        🌞
+                    </button>
+                    <button id="darkThemeBtn" class="btn btn-sm btn-outline-light" title="Темная тема">
+                        🌙
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="footer bg-dark text-white mt-5 py-4">
+        <div class="container text-center">
+            <p>&copy; 2026 Зоопарк - Все права защищены</p>
+            <p class="small">Часы работы: Ежедневно с 9:00 до 20:00</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    <script src="~/js/theme-switcher.js"></script>
+
+    <script>
+        // Обработчики переключения тем
+        document.getElementById('lightThemeBtn').addEventListener('click', function() {
+            switchTheme('light');
+        });
+
+        document.getElementById('darkThemeBtn').addEventListener('click', function() {
+            switchTheme('dark');
+        });
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

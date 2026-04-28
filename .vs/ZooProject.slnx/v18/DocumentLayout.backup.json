@@ -1,0 +1,370 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ya\\source\\repos\\ZooProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\models\\zoodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\models\\zoodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\models\\zoodbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\models\\zoodbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\wwwroot\\js\\theme-switcher.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\wwwroot\\js\\theme-switcher.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\wwwroot\\css\\dark-theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\wwwroot\\css\\dark-theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\zooproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\zooproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\views\\tickets\\buy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\views\\tickets\\buy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\controllers\\animalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\controllers\\animalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\views\\tickets\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\views\\tickets\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\views\\animals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\views\\animals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\views\\animals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\views\\animals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|c:\\users\\ya\\source\\repos\\zooproject\\zooproject\\wwwroot\\css\\light-theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B7832E36-B187-E95A-398E-FE953D102F62}|ZooProject\\ZooProject.csproj|solutionrelative:zooproject\\wwwroot\\css\\light-theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 163,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "ZooProject\\Controllers\\TicketsController.cs",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "ZooProject\\Controllers\\TicketsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAIAwwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:48:59.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dark-theme.css",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\wwwroot\\css\\dark-theme.css",
+              "RelativeDocumentMoniker": "ZooProject\\wwwroot\\css\\dark-theme.css",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\wwwroot\\css\\dark-theme.css",
+              "RelativeToolTip": "ZooProject\\wwwroot\\css\\dark-theme.css",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAiwCUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-22T11:25:26.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ZooDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Models\\ZooDbContext.cs",
+              "RelativeDocumentMoniker": "ZooProject\\Models\\ZooDbContext.cs",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Models\\ZooDbContext.cs",
+              "RelativeToolTip": "ZooProject\\Models\\ZooDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T07:07:01.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "theme-switcher.js",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\wwwroot\\js\\theme-switcher.js",
+              "RelativeDocumentMoniker": "ZooProject\\wwwroot\\js\\theme-switcher.js",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\wwwroot\\js\\theme-switcher.js",
+              "RelativeToolTip": "ZooProject\\wwwroot\\js\\theme-switcher.js",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-22T11:25:40.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ZooDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Models\\ZooDbContextFactory.cs",
+              "RelativeDocumentMoniker": "ZooProject\\Models\\ZooDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Models\\ZooDbContextFactory.cs",
+              "RelativeToolTip": "ZooProject\\Models\\ZooDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T07:24:12.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "ZooProject\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Models\\Ticket.cs",
+              "RelativeToolTip": "ZooProject\\Models\\Ticket.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwvzkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:49:23.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Models\\Animal.cs",
+              "RelativeDocumentMoniker": "ZooProject\\Models\\Animal.cs",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Models\\Animal.cs",
+              "RelativeToolTip": "ZooProject\\Models\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:49:11.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ZooProject.csproj",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\ZooProject.csproj",
+              "RelativeDocumentMoniker": "ZooProject\\ZooProject.csproj",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\ZooProject.csproj",
+              "RelativeToolTip": "ZooProject\\ZooProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-24T07:40:11.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\appsettings.json",
+              "RelativeDocumentMoniker": "ZooProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\appsettings.json",
+              "RelativeToolTip": "ZooProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-23T20:14:10.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnimalsController.cs",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Controllers\\AnimalsController.cs",
+              "RelativeDocumentMoniker": "ZooProject\\Controllers\\AnimalsController.cs",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Controllers\\AnimalsController.cs",
+              "RelativeToolTip": "ZooProject\\Controllers\\AnimalsController.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAkwLkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:48:48.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Buy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Tickets\\Buy.cshtml",
+              "RelativeDocumentMoniker": "ZooProject\\Views\\Tickets\\Buy.cshtml",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Tickets\\Buy.cshtml",
+              "RelativeToolTip": "ZooProject\\Views\\Tickets\\Buy.cshtml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAkwJ8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T10:52:39.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Program.cs",
+              "RelativeDocumentMoniker": "ZooProject\\Program.cs",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Program.cs",
+              "RelativeToolTip": "ZooProject\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwCcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:55:09.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ZooProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ZooProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T10:54:41.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ZooProject\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ZooProject\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAiwIcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T10:53:22.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ZooProject\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ZooProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:52:59.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Animals\\Index.cshtml",
+              "RelativeDocumentMoniker": "ZooProject\\Views\\Animals\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Animals\\Index.cshtml",
+              "RelativeToolTip": "ZooProject\\Views\\Animals\\Index.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T10:50:53.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Animals\\Details.cshtml",
+              "RelativeDocumentMoniker": "ZooProject\\Views\\Animals\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Animals\\Details.cshtml",
+              "RelativeToolTip": "ZooProject\\Views\\Animals\\Details.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAiwEcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T10:51:03.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Tickets\\Success.cshtml",
+              "RelativeDocumentMoniker": "ZooProject\\Views\\Tickets\\Success.cshtml",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\Views\\Tickets\\Success.cshtml",
+              "RelativeToolTip": "ZooProject\\Views\\Tickets\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T10:54:28.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ZooProject\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ZooProject\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAJEBAAAAAAAAAAAiwK0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-21T10:54:54.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "light-theme.css",
+              "DocumentMoniker": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\wwwroot\\css\\light-theme.css",
+              "RelativeDocumentMoniker": "ZooProject\\wwwroot\\css\\light-theme.css",
+              "ToolTip": "C:\\Users\\ya\\source\\repos\\ZooProject\\ZooProject\\wwwroot\\css\\light-theme.css",
+              "RelativeToolTip": "ZooProject\\wwwroot\\css\\light-theme.css",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-22T11:25:14.779Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 112,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

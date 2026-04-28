@@ -1,0 +1,311 @@
+﻿:root {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --card-bg: #2d2d2d;
+    --border-color: #404040;
+    --shadow-color: rgba(0,0,0,0.3);
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.navbar {
+    background-color: #1a1a1a !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255,255,255,0.85);
+}
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+        color: #ffffff;
+    }
+
+.animal-card .card {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.card-title {
+    color: var(--text-primary);
+}
+
+.card-text {
+    color: var(--text-secondary) !important;
+}
+
+.hero-section {
+    color: white;
+}
+
+    .hero-section .hero-content h1,
+    .hero-section .hero-content .lead {
+        color: white;
+    }
+
+.feature-card-vertical {
+    background-color: var(--card-bg);
+    box-shadow: 0 10px 30px var(--shadow-color);
+}
+
+.feature-content h2 {
+    color: #4caf50;
+}
+
+.feature-description {
+    color: var(--text-secondary);
+}
+
+.feature-details {
+    color: var(--text-primary);
+}
+
+    .feature-details li {
+        border-bottom-color: var(--border-color);
+    }
+
+    .feature-details strong {
+        color: #4caf50;
+    }
+
+.price-info, .schedule-info {
+    background-color: var(--bg-secondary);
+}
+
+    .price-info h5, .schedule-info h5 {
+        color: #4caf50;
+    }
+
+    .price-info p, .schedule-info p {
+        color: var(--text-primary);
+    }
+
+.info-section h2 {
+    color: var(--text-primary);
+}
+
+.hours-list li, .contacts-list li {
+    color: var(--text-primary);
+    border-bottom-color: var(--border-color);
+}
+
+    .hours-list li strong, .contacts-list li strong {
+        color: #4caf50;
+    }
+
+.animals-grid h1 {
+    color: var(--text-primary);
+}
+
+.animal-details {
+    background-color: var(--card-bg);
+}
+
+    .animal-details h1 {
+        color: var(--text-primary);
+    }
+
+.latin-name {
+    color: var(--text-secondary);
+}
+
+.animal-info {
+    background-color: var(--bg-secondary);
+}
+
+.info-label {
+    color: #4caf50;
+}
+
+.info-value {
+    color: var(--text-primary);
+}
+
+.description h3, .fun-fact h3 {
+    color: var(--text-primary);
+}
+
+.description p {
+    color: var(--text-primary);
+}
+
+.fact-box {
+    background: linear-gradient(135deg, #2d2d2d, #1a1a1a);
+    border-left-color: #ff9800;
+    color: var(--text-primary);
+}
+
+.ticket-form {
+    background-color: var(--card-bg);
+}
+
+    .ticket-form h1 {
+        color: var(--text-primary);
+    }
+
+.form-group label {
+    color: var(--text-primary);
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.form-control,
+input[name="CardNumber"],
+input[name="CardExpiry"],
+input[name="CardCvv"] {
+    background-color: #ffffff !important;
+    color: #333333 !important;
+    border: 1px solid #ced4da;
+}
+
+    .form-control:focus,
+    input[name="CardNumber"]:focus,
+    input[name="CardExpiry"]:focus,
+    input[name="CardCvv"]:focus {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #4caf50;
+        box-shadow: 0 0 0 0.2rem rgba(76, 175, 80, 0.25);
+    }
+
+    ::placeholder,
+    .form-control::placeholder {
+        color: #999999 !important;
+        opacity: 1;
+    }
+
+.form-text {
+    color: var(--text-secondary) !important;
+}
+
+.text-danger,
+.field-validation-error {
+    color: #ff6b6b !important;
+}
+
+.info-panel {
+    background-color: var(--bg-secondary);
+    border-left-color: #4caf50;
+}
+
+    .info-panel h4,
+    .info-panel ul li {
+        color: var(--text-primary);
+    }
+
+.total-price {
+    background-color: var(--bg-secondary);
+}
+
+    .total-price h4 {
+        color: #4caf50;
+    }
+
+.card-payment-section {
+    background: var(--bg-secondary);
+    border-color: var(--border-color);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+    .card-payment-section h4 {
+        color: #000000 !important;
+    }
+
+    .card-payment-section .form-group label {
+        color: #000000 !important;
+    }
+
+.secure-badge span {
+    background: #2d5a2d;
+    color: #ffffff;
+}
+
+.search-filter input {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+    .search-filter input::placeholder {
+        color: var(--text-secondary);
+    }
+
+    .search-filter input:focus {
+        border-color: #4caf50;
+    }
+
+.btn-primary {
+    background-color: #2e7d32;
+    border-color: #2e7d32;
+}
+
+    .btn-primary:hover {
+        background-color: #1b5e20;
+        border-color: #1b5e20;
+    }
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+}
+
+    .btn-secondary:hover {
+        background-color: #5a6268;
+        border-color: #545b62;
+    }
+
+.breadcrumb {
+    background: transparent;
+}
+
+.breadcrumb-item a {
+    color: #4caf50;
+}
+
+.breadcrumb-item.active {
+    color: var(--text-secondary);
+}
+
+.footer {
+    background-color: #1a1a1a !important;
+}
+
+    .footer p {
+        color: #cccccc;
+    }
+
+.success-page h1 {
+    color: var(--text-primary);
+}
+
+.success-page .lead {
+    color: #4caf50;
+}
+
+.success-page p {
+    color: var(--text-secondary);
+}
+.btn-primary:active, .btn-primary:focus, .btn-primary.active {
+    background-color: #2e7d32 !important;
+    border-color: #2e7d32 !important;
+    box-shadow: none !important;
+}
+
+.btn-success:active, .btn-success:focus, .btn-success.active {
+    background-color: #2e7d32 !important;
+    border-color: #2e7d32 !important;
+    box-shadow: none !important;
+}
+
+.btn-secondary:active, .btn-secondary:focus, .btn-secondary.active {
+    background-color: #6c757d !important;
+    border-color: #6c757d !important;
+    box-shadow: none !important;
+}

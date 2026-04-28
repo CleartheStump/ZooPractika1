@@ -1,0 +1,160 @@
+﻿@model ZooProject.Models.Ticket
+
+@{
+    ViewData["Title"] = "Покупка билета";
+}
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="ticket-form">
+                <h1 class="text-center mb-4">Покупка билета на экскурсию</h1>
+
+                <div class="info-panel mb-4">
+                    <h4>Информация о ценах</h4>
+                    <ul>
+                        <li>Взрослый билет (18+): 500 ₽</li>
+                        <li>Детский билет (3-17 лет): 250 ₽</li>
+                        <li>Дети до 3 лет: бесплатно</li>
+                    </ul>
+                </div>
+
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <form asp-action="Buy" method="post" id="ticketForm">
+                    <div class="form-group mb-3">
+                        <label asp-for="VisitorName">Ваше имя *</label>
+                        <input asp-for="VisitorName" class="form-control" required>
+                        <span asp-validation-for="VisitorName" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="VisitorEmail">Email *</label>
+                        <input asp-for="VisitorEmail" type="email" class="form-control" required>
+                        <span asp-validation-for="VisitorEmail" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="VisitorPhone">Телефон *</label>
+                        <input asp-for="VisitorPhone" class="form-control" required>
+                        <span asp-validation-for="VisitorPhone" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="ExcursionDate">Дата экскурсии *</label>
+                        <input asp-for="ExcursionDate" type="date" class="form-control" required
+                               min="@DateTime.Now.ToString("yyyy-MM-dd")">
+                        <span asp-validation-for="ExcursionDate" class="text-danger"></span>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group mb-3">
+                                <label asp-for="AdultCount">Количество взрослых *</label>
+                                <input asp-for="AdultCount" type="number" class="form-control" min="0" value="0" required>
+                                <span asp-validation-for="AdultCount" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group mb-3">
+                                <label asp-for="ChildCount">Количество детей *</label>
+                                <input asp-for="ChildCount" type="number" class="form-control" min="0" value="0" required>
+                                <span asp-validation-for="ChildCount" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-payment-section mt-4 p-3" style="background: #f8f9fa; border-radius: 10px;">
+                        <h4 class="mb-3">Данные банковской карты</h4>
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="form-group mb-3">
+                                    <label asp-for="CardNumber">Номер карты *</label>
+                                    <input asp-for="CardNumber" type="text" class="form-control"
+                                           placeholder="1234 5678 9012 3456"
+                                           maxlength="19" required>
+                                    <span asp-validation-for="CardNumber" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="CardExpiry">Срок действия *</label>
+                                    <input asp-for="CardExpiry" type="text" class="form-control"
+                                           placeholder="ММ/ГГ" maxlength="7" required>
+                                    <span asp-validation-for="CardExpiry" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="CardCvv">CVV/CVC код *</label>
+                                    <input asp-for="CardCvv" type="password" class="form-control"
+                                           placeholder="123" maxlength="3" required>
+                                    <span asp-validation-for="CardCvv" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="secure-badge mt-2">
+                            <span class="text-success">🔒 Информация защищена</span>
+                        </div>
+                    </div>
+
+                    <div class="total-price mb-4 mt-4">
+                        <h4>Итого к оплате: <span id="totalAmount">0</span> ₽</h4>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-success btn-lg">Оплатить и оформить билет</button>
+                        <a href="/" class="btn btn-secondary btn-lg">Отмена</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function calculateTotal() {
+            var adultCount = parseInt(document.querySelector('[name="AdultCount"]').value) || 0;
+            var childCount = parseInt(document.querySelector('[name="ChildCount"]').value) || 0;
+            var total = (adultCount * 500) + (childCount * 250);
+            document.getElementById('totalAmount').innerText = total;
+        }
+
+        function formatCardNumber(input) {
+            let value = input.value.replace(/\s/g, '').replace(/[^\d]/g, '');
+            if (value.length > 16) value = value.slice(0, 16);
+            let formatted = '';
+            for (let i = 0; i < value.length; i++) {
+                if (i > 0 && i % 4 === 0) formatted += ' ';
+                formatted += value[i];
+            }
+            input.value = formatted;
+        }
+
+        function formatExpiry(input) {
+            let value = input.value.replace(/[^\d]/g, '');
+            if (value.length >= 3) {
+                value = value.slice(0, 2) + '/' + value.slice(2, 4);
+            }
+            input.value = value;
+        }
+
+        document.querySelector('[name="AdultCount"]').addEventListener('input', calculateTotal);
+        document.querySelector('[name="ChildCount"]').addEventListener('input', calculateTotal);
+
+        var cardNumberInput = document.querySelector('[name="CardNumber"]');
+        if (cardNumberInput) {
+            cardNumberInput.addEventListener('input', function() { formatCardNumber(this); });
+        }
+
+        var expiryInput = document.querySelector('[name="CardExpiry"]');
+        if (expiryInput) {
+            expiryInput.addEventListener('input', function() { formatExpiry(this); });
+        }
+
+        calculateTotal();
+    </script>
+}
